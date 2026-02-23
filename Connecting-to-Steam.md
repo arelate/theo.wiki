@@ -3,7 +3,6 @@
 - [Connect to vangogh](https://github.com/arelate/theo/wiki/Connecting-to-vangogh) 
 - Setup SteamCMD: `theo setup-steamcmd`
 - Connect to Steam: `theo connect -steam -username {SteamUsername}`
-- As needed, reconnect to Steam: `theo connect -steam` (no need to specify `username` after it's been cached on first run)
 
 ## Pre-requisites
 
