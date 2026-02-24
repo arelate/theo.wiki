@@ -18,7 +18,13 @@ Similarly to operating system, theo allows you to specify [language code](https:
 
 Note: similarly to different operating system versions, you only need to specify language code when multiple versions are installed. If only one is installed (doesn't matter which one), theo will use the installed one for all operations (e.g. `run`, `uninstall`).
 
-## Retina mode for Windows versions on macOS
+## Prefix operations
+
+### Installing Microsoft Visual Studio C++ Redistributable
+
+During [WINE setup](https://github.com/arelate/theo/wiki/Setting-up-WINE) theo fetches [Microsoft Visual C++ Redistributable latest supported downloads](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). You can install them in a game prefix with `theo prefix -install-wine-binary vcredistx64` (for 64-bit version, or `vcredistx86` for 32-bit version).
+
+### Retina mode for Windows versions on macOS
 
 theo provides prefix mod retina command to set Retina mode. See more information [here](https://gitlab.winehq.org/wine/wine/-/wikis/Commands/winecfg#screen-resolution-dpi-setting): theo prefix mod retina {Game-Id}, where {Game-Id} is {GOG-Id} or {Steam-AppId}.
 
