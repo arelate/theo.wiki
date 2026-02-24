@@ -8,13 +8,15 @@
 ## Pre-requisites
 
 - Make sure [theo is connected to vangogh](https://github.com/arelate/theo/wiki/Connecting-to-vangogh). Steam operations are enabled by [Valve's official Steam CLI client: SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD). vangogh downloads and serves SteamCMD binaries for various operating systems, so theo requires a valid vangogh session established (and user permissions enabling downloads) to be able to download and setup SteamCMD for the current operating system.
-- Make sure SteamCMD is setup by running `theo setup-steamcmd` once. SteamCMD updates itself, so after unpacking the binaries you should be good to go!
+- Make sure SteamCMD is set up by running `theo setup-steamcmd` once. SteamCMD updates itself, so after unpacking the binaries you should be good to go!
 
 ## Connecting to Steam
 
-- Run `theo connect -steam -username {SteamUsername}` to go through SteamCMD authorization flow. SteamCMD will request a password for a provided {SteamUsername}. If this user has [Steam Guard](https://help.steampowered.com/en/faqs/view/06B0-26E6-2CF8-254C) setup - SteamCMD will wait for confirmation on a mobile device.
+- Run `theo connect -steam -username {SteamUsername}` to go through SteamCMD authorization flow. 
 
-Important: theo doesn't store Steam password or cached credentials. This is managed by SteamCMD. What that means is that `password` parameter is not used, nor stored. You will need to provide it every time SteamCMD asks for it. SteamCMD has it's own logic for caching credentials and may ask to re-authenticate. It's recommended to run `theo connect -steam` (you can omit username if you've run `connect` before with username at least once) before installing new Steam games
+SteamCMD will request a password for a provided {SteamUsername}. If this user has [Steam Guard](https://help.steampowered.com/en/faqs/view/06B0-26E6-2CF8-254C) setup - SteamCMD will wait for confirmation on a mobile device.
+
+Important: theo doesn't see or store Steam password or cached credentials. This is managed by SteamCMD. What that means is that `password` parameter is not used, nor stored. You will need to provide it every time SteamCMD asks for it. SteamCMD has its own logic for caching credentials and may ask to re-authenticate. It's recommended to run `theo connect -steam` (you can omit username if you've run `connect` before with username at least once) before installing new Steam games
 
 ## Resetting connection
 
