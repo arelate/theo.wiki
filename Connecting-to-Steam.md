@@ -3,6 +3,7 @@
 - [Connect to vangogh](https://github.com/arelate/theo/wiki/Connecting-to-vangogh) 
 - Setup SteamCMD: `theo setup-steamcmd`
 - Connect to Steam: `theo connect -steam -username {SteamUsername}`
+- (Optionally) [Setup WINE](https://github.com/arelate/theo/wiki/Setting-up-WINE) if you're planning to run Windows versions on macOS, Linux
 
 ## Pre-requisites
 
