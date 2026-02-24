@@ -20,12 +20,18 @@ Note: similarly to different operating system versions, you only need to specify
 
 ## Prefix operations
 
+In all the examples below - {Game-Id} is {GOG-Id} or {Steam-AppId}.
+
 ### Installing Microsoft Visual Studio C++ Redistributable
 
-During [WINE setup](https://github.com/arelate/theo/wiki/Setting-up-WINE) theo fetches [Microsoft Visual C++ Redistributable latest supported downloads](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). You can install them in a game prefix with `theo prefix -install-wine-binary vcredistx64` (for 64-bit version, or `vcredistx86` for 32-bit version).
+During [WINE setup](https://github.com/arelate/theo/wiki/Setting-up-WINE) theo fetches [Microsoft Visual C++ Redistributable latest supported downloads](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170). You can install them in a game prefix with `theo prefix -install-wine-binary vcredistx64 -id {Game-Id}` (for 64-bit version, or `vcredistx86` for 32-bit version).
 
-### Retina mode for Windows versions on macOS
+### Toggling Retina mode on macOS
 
-theo provides prefix mod retina command to set Retina mode. See more information [here](https://gitlab.winehq.org/wine/wine/-/wikis/Commands/winecfg#screen-resolution-dpi-setting): theo prefix mod retina {Game-Id}, where {Game-Id} is {GOG-Id} or {Steam-AppId}.
+theo provides prefix mod retina command to set Retina mode. See more information [here](https://gitlab.winehq.org/wine/wine/-/wikis/Commands/winecfg#screen-resolution-dpi-setting): `theo prefix mod retina -id {Game-Id}`
 
-To revert this change (disable Retina mode) use the command with a revert flag, e.g.: theo prefix mod retina {Game-Id} -revert.
+To revert this change (disable Retina mode) use the command with a revert flag, e.g.: `theo prefix mod retina -id {Game-Id} -revert`.
+
+### Running WINE programs (e.g. regedit)
+
+You can run WINE program in a prefix with `theo prefix -program {WineProgram} -id {Game-Id}`, where {WineProgram} is [one of the supported programs](https://github.com/arelate/southern_light/blob/edb589a70b59f0eac77f36f71b1a3360f01f9eef/wine_integration/wine_programs.go#L6).
