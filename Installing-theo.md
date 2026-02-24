@@ -1,6 +1,6 @@
 To install `theo` you'll need Go installed on your machine. Please follow [official instructions](https://go.dev/doc/install) to do that. You might want to verify that Go binaries folder is part of your PATH or you'll need to navigate to `~/usr/go/bin` to run it.
 
-When Go is properly installed, you can then run `go install github.com/arelate/theo@latest` to install the latest available version of `theo`.
+When Go is properly installed, you can then run `GOEXPERIMENT=jsonv2 go install github.com/arelate/theo@latest` to install the latest available version of `theo`.
 
 ## Installing on Steam Deck
 
