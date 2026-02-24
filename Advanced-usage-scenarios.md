@@ -28,9 +28,9 @@ During [WINE setup](https://github.com/arelate/theo/wiki/Setting-up-WINE) theo f
 
 ### Toggling Retina mode on macOS
 
-theo provides prefix mod retina command to set Retina mode. See more information [here](https://gitlab.winehq.org/wine/wine/-/wikis/Commands/winecfg#screen-resolution-dpi-setting): `theo prefix mod retina -id {Game-Id}`
+theo provides prefix mod retina command to set Retina mode. See more information [here](https://gitlab.winehq.org/wine/wine/-/wikis/Commands/winecfg#screen-resolution-dpi-setting): `theo prefix -mod retina -id {Game-Id}`
 
-To revert this change (disable Retina mode) use the command with a revert flag, e.g.: `theo prefix mod retina -id {Game-Id} -revert`.
+To revert this change (disable Retina mode) use the command with a revert flag, e.g.: `theo prefix -mod retina -id {Game-Id} -revert`.
 
 ### Running WINE programs (e.g. regedit)
 
